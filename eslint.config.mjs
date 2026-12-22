@@ -22,7 +22,19 @@ export default tseslint.config(
     ...tseslint.configs.disableTypeChecked,
   },
   {
-    ignores: ['node_modules/', 'playwright-report/', 'test-results/', 'blob-report/', 'all-blob-reports/', '.playwright-cli/', 'dist/'],
+    ignores: [
+      'node_modules/',
+      'playwright-report/',
+      'test-results/',
+      'blob-report/',
+      'all-blob-reports/',
+      '.playwright-cli/',
+      'dist/',
+      // Generated agent skills (wico / playwright init-skills): example templates for other stacks, outside tsconfig.
+      '.claude/',
+      '.agents/',
+      '.cursor/',
+    ],
   },
   {
     // Page objects and components carry actions and assertions too — same rules apply.
