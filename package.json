@@ -41,7 +41,7 @@
     "eslint-plugin-playwright": "^2.12.3",
     "prettier": "^3.10.3",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "wico-playwright-agent-skills": "^2.5.0"
   }
 }
